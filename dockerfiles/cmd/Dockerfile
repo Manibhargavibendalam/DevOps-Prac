@@ -1,3 +1,2 @@
-FROM almalinux:8.7
-RUN dnf install nginx -y
+FROM nginx:latest
 CMD ["nginx", "-g", "daemon off;"]
